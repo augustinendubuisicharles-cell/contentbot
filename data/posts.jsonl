@@ -275,3 +275,5 @@
 {"posted_at": "2026-12-17T22:00:01.360035+00:00", "edition": "evening", "platform": "telegram", "ok": true, "post_id": "272", "url": "", "title": "Daily Brief Evening | Thu 17 Dec 2026", "error": ""}
 {"posted_at": "2026-12-18T11:52:53.204361+00:00", "edition": "morning", "platform": "tiktok", "ok": false, "post_id": "", "url": "", "title": "Daily Brief Morning | Fri 18 Dec 2026", "error": "upload not finished (status PROCESSING_UPLOAD)"}
 {"posted_at": "2026-12-18T11:52:53.204561+00:00", "edition": "morning", "platform": "telegram", "ok": true, "post_id": "274", "url": "", "title": "Daily Brief Morning | Fri 18 Dec 2026", "error": ""}
+{"posted_at": "2026-12-18T21:43:31.041778+00:00", "edition": "evening", "platform": "tiktok", "ok": true, "post_id": "v_pub_file~v2-1.7720762408276625430", "url": "", "title": "Daily Brief Evening | Fri 18 Dec 2026", "error": ""}
+{"posted_at": "2026-12-18T21:43:31.041998+00:00", "edition": "evening", "platform": "telegram", "ok": true, "post_id": "276", "url": "", "title": "Daily Brief Evening | Fri 18 Dec 2026", "error": ""}
