@@ -1,17 +1,17 @@
-# ContentBot performance (253 posts)
+# ContentBot performance (278 posts)
 
 | Platform | Edition | Hour posted | Posts | Avg views |
 |---|---|---|---|---|
 | tiktok | evening | 12:00 | 1 | 0 |
-| tiktok | evening | 13:00 | 1 | 0 |
+| tiktok | evening | 13:00 | 2 | 0 |
 | tiktok | evening | 20:00 | 5 | 0 |
 | telegram | evening | 20:00 | 6 | 0 |
 | tiktok | evening | 22:00 | 11 | 0 |
-| telegram | evening | 22:00 | 11 | 0 |
-| tiktok | morning | 11:00 | 8 | 0 |
-| telegram | morning | 11:00 | 8 | 0 |
-| tiktok | evening | 21:00 | 13 | 0 |
-| telegram | evening | 21:00 | 13 | 0 |
+| telegram | evening | 22:00 | 12 | 0 |
+| tiktok | morning | 11:00 | 10 | 0 |
+| telegram | morning | 11:00 | 11 | 0 |
+| tiktok | evening | 21:00 | 16 | 0 |
+| telegram | evening | 21:00 | 16 | 0 |
 | tiktok | morning | 13:00 | 12 | 0 |
 | telegram | morning | 13:00 | 12 | 0 |
 | tiktok | evening | 00:00 | 8 | 0 |
@@ -21,11 +21,11 @@
 | tiktok | morning | 09:00 | 1 | 0 |
 | telegram | morning | 09:00 | 1 | 0 |
 | tiktok | morning | 12:00 | 4 | 0 |
-| telegram | morning | 12:00 | 5 | 0 |
+| telegram | morning | 12:00 | 6 | 0 |
 | tiktok | morning | 14:00 | 11 | 0 |
 | telegram | morning | 14:00 | 11 | 0 |
-| tiktok | evening | 23:00 | 11 | 0 |
-| telegram | evening | 23:00 | 11 | 0 |
+| tiktok | evening | 23:00 | 12 | 0 |
+| telegram | evening | 23:00 | 12 | 0 |
 | tiktok | evening | 01:00 | 4 | 0 |
 | telegram | evening | 01:00 | 5 | 0 |
 | tiktok | morning | 15:00 | 2 | 0 |
@@ -34,12 +34,12 @@
 | telegram | morning | 17:00 | 4 | 0 |
 | tiktok | evening | 03:00 | 2 | 0 |
 | telegram | evening | 03:00 | 2 | 0 |
-| tiktok | morning | 16:00 | 3 | 0 |
-| telegram | morning | 16:00 | 3 | 0 |
+| tiktok | morning | 16:00 | 4 | 0 |
+| telegram | morning | 16:00 | 4 | 0 |
 | tiktok | evening | 02:00 | 1 | 0 |
 | telegram | evening | 02:00 | 1 | 0 |
-| tiktok | evening | 08:00 | 1 | 0 |
-| telegram | evening | 08:00 | 1 | 0 |
+| tiktok | evening | 08:00 | 2 | 0 |
+| telegram | evening | 08:00 | 2 | 0 |
 | tiktok | morning | 00:00 | 1 | 0 |
 | telegram | morning | 00:00 | 1 | 0 |
 | tiktok | evening | 14:00 | 1 | 0 |
@@ -63,6 +63,11 @@
 | telegram | evening | 09:00 | 1 | 0 |
 | tiktok | morning | 20:00 | 1 | 0 |
 | telegram | morning | 20:00 | 1 | 0 |
+| tiktok | morning | 23:00 | 1 | 0 |
+| telegram | morning | 23:00 | 1 | 0 |
+| telegram | evening | 13:00 | 1 | 0 |
+| tiktok | morning | 01:00 | 1 | 0 |
+| telegram | morning | 01:00 | 1 | 0 |
 
 ## Top posts
 - 0 views, tiktok: [Why Is Adidas Fighting Over Four Stripes? | Daily Brief]()
